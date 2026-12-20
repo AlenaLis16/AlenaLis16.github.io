@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://AlenaLis16.github.io/sitemap.xml
