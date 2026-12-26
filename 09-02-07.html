@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подготовка к демоэкзамену 09.02.07 (Программист, Администратор БД, Специалист по ИС) | Эксперт ДЭ Москва</title>
+    <meta name="description" content="Индивидуальная и групповая подготовка к демонстрационному экзамену (ДЭ) 09.02.07 Информационные системы и программирование (КИМ 2027, включая формат г. Москва). Линейный и главный эксперт ДЭ, преподаватель колледжа Москвы Алёна Вадимовна. Windows и Linux (РедОС, Astra Linux, BaseAlt). Официальный чек.">
+    <meta name="keywords" content="подготовка к демоэкзамену 09.02.07, подготовка к демонстрационному экзамену 09.02.07, подготовка к ДЭ 09.02.07, демоэкзамен 09.02.07 программист, демоэкзамен 09.02.07 администратор баз данных, демоэкзамен 09.02.07 специалист по информационным системам, КИМ 09.02.07-2-2027, ДЭ 09.02.07 Москва">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Подготовка к демоэкзамену 09.02.07 — Информационные системы и программирование">
+    <meta property="og:description" content="Разбор КИМ 09.02.07 (2027), БД в 3НФ, C#, Python, Windows и Linux (РедОС, Astra Linux, BaseAlt). Главный и линейный эксперт ДЭ, г. Москва.">
+    <meta property="og:type" content="website">
+
+    <!-- Микроразметка Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      "name": "Подготовка к демонстрационному экзамену (ДЭ) 09.02.07 Информационные системы и программирование",
+      "description": "Индивидуальная и групповая онлайн-подготовка к сдаче демонстрационного экзамена по специальности 09.02.07 (квалификации: Программист, Специалист по ИС, Администратор баз данных) по КИМ 2027 года, включая изменённый формат г. Москва.",
+      "provider": {
+        "@type": "Person",
+        "name": "Алёна Вадимовна",
+        "jobTitle": "Преподаватель колледжа г. Москва, главный и линейный эксперт ДЭ"
+      },
+      "knowsAbout": [
+        "Подготовка к демоэкзамену 09.02.07",
+        "Подготовка к демонстрационному экзамену 09.02.07",
+        "Подготовка к ДЭ 09.02.07",
+        "09.02.07 Информационные системы и программирование",
+        "КИМ 09.02.07-2-2027",
+        "Программист 09.02.07",
+        "Администратор баз данных 09.02.07",
+        "Специалист по информационным системам 09.02.07",
+        "C#",
+        "Python",
+        "MSSQL",
+        "MySQL",
+        "PostgreSQL",
+        "SQLite",
+        "Ред База Данных",
+        "Ред БД",
+        "RedExpert",
+        "Linux",
+        "Ред ОС",
+        "Astra Linux",
+        "BaseAlt СПО",
+        "Windows"
+      ]
+    }
+    </script>
+
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --text: #0f172a;
+            --text-muted: #475569;
+            --primary: #1d4ed8;
+            --primary-light: #eff6ff;
+            --primary-border: #bfdbfe;
+            --max-color: #4f46e5;
+            --max-hover: #4338ca;
+            --tg-color: #0284c7;
+            --tg-hover: #0369a1;
+            --rutube-color: #0f172a;
+            --rutube-hover: #334155;
+            --border: #e2e8f0;
+            --warn-bg: #fffbeb;
+            --warn-border: #fde68a;
+            --warn-text: #92400e;
+            --moscow-bg: #f0fdf4;
+            --moscow-border: #bbf7d0;
+            --moscow-text: #166534;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1020px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Навигация */
+        header {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+            padding: 14px 0;
+            position: sticky;
+            top: 0;
+            z-index: 20;
+        }
+
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .back-link {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--primary);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        nav {
+            display: flex;
+            gap: 18px;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .header-cta {
+            background: var(--max-color);
+            color: #fff !important;
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-weight: 600 !important;
+        }
+
+        .header-cta:hover {
+            background: var(--max-hover);
+        }
+
+        /* Hero-блок */
+        .hero {
+            padding: 44px 0 32px;
+        }
+
+        .badges-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--primary-light);
+            color: var(--primary);
+            border: 1px solid var(--primary-border);
+            font-weight: 600;
+            font-size: 0.82rem;
+            padding: 5px 12px;
+            border-radius: 20px;
+        }
+
+        .badge-moscow {
+            background: var(--moscow-bg);
+            color: var(--moscow-text);
+            border-color: var(--moscow-border);
+        }
+
+        h1 {
+            font-size: 2.1rem;
+            line-height: 1.22;
+            margin-bottom: 16px;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-sub {
+            font-size: 1.08rem;
+            color: var(--text-muted);
+            max-width: 840px;
+            margin-bottom: 22px;
+        }
+
+        .moscow-alert {
+            background: var(--moscow-bg);
+            border-left: 4px solid #16a34a;
+            padding: 14px 18px;
+            border-radius: 0 10px 10px 0;
+            margin-bottom: 26px;
+            font-size: 0.98rem;
+            color: #14532d;
+        }
+
+        .cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 13px 22px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 0.98rem;
+            text-decoration: none;
+            transition: opacity 0.2s, transform 0.1s;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .btn-max {
+            background: var(--max-color);
+            color: #fff;
+        }
+
+        .btn-max:hover {
+            background: var(--max-hover);
+        }
+
+        .btn-tg {
+            background: var(--tg-color);
+            color: #fff;
+        }
+
+        .btn-tg:hover {
+            background: var(--tg-hover);
+        }
+
+        .btn-rutube {
+            background: var(--rutube-color);
+            color: #fff;
+        }
+
+        .btn-rutube:hover {
+            background: var(--rutube-hover);
+        }
+
+        .btn-outline {
+            background: var(--surface);
+            color: var(--text);
+            border: 1px solid var(--border);
+        }
+
+        .btn-outline:hover {
+            background: #f1f5f9;
+        }
+
+        /* Секции */
+        section {
+            padding: 34px 0;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            margin-bottom: 10px;
+            letter-spacing: -0.01em;
+        }
+
+        .section-lead {
+            color: var(--text-muted);
+            margin-bottom: 22px;
+            font-size: 1rem;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 18px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 18px;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 22px;
+        }
+
+        .card-code {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            background: var(--primary-light);
+            padding: 3px 9px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        .card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+            line-height: 1.35;
+        }
+
+        .card p, .card li {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .card ul {
+            padding-left: 18px;
+            margin-top: 8px;
+        }
+
+        .card ul li {
+            margin-bottom: 6px;
+        }
+
+        .tags-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        .tech-tag {
+            background: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            color: #1e293b;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+
+        /* Правила и оплата */
+        .rules-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 26px;
+        }
+
+        .check-list {
+            list-style: none;
+            display: grid;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .check-list li {
+            padding-left: 26px;
+            position: relative;
+            font-size: 0.98rem;
+        }
+
+        .check-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: 800;
+        }
+
+        .payment-notice {
+            background: var(--warn-bg);
+            border: 1px solid var(--warn-border);
+            color: var(--warn-text);
+            padding: 16px 20px;
+            border-radius: 10px;
+            font-size: 0.95rem;
+        }
+
+        .payment-notice-title {
+            font-weight: 700;
+            margin-bottom: 10px;
+            font-size: 1.02rem;
+        }
+
+        .payment-notice ul {
+            padding-left: 20px;
+            display: grid;
+            gap: 8px;
+        }
+
+        /* FAQ */
+        .faq-list {
+            display: grid;
+            gap: 12px;
+        }
+
+        .faq-item {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 18px 22px;
+            transition: border-color 0.2s;
+        }
+
+        .faq-item[open] {
+            border-color: var(--primary);
+        }
+
+        .faq-item summary {
+            font-weight: 700;
+            font-size: 1.05rem;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            color: var(--text);
+        }
+
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-item summary::after {
+            content: "+";
+            font-size: 1.4rem;
+            font-weight: 400;
+            color: var(--primary);
+            flex-shrink: 0;
+            line-height: 1;
+        }
+
+        .faq-item[open] summary::after {
+            content: "−";
+        }
+
+        .faq-item p {
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.96rem;
+        }
+
+        /* Контакты */
+        .contact-section {
+            background: var(--surface);
+            border: 2px solid var(--primary);
+            border-radius: 16px;
+            padding: 36px 24px;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            margin-bottom: 10px;
+        }
+
+        .contact-section p {
+            color: var(--text-muted);
+            max-width: 640px;
+            margin: 0 auto 24px;
+        }
+
+        .contact-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .email-block {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        .email-block a {
+            color: var(--primary);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 28px 0;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border);
+            margin-top: 32px;
+        }
+
+        footer a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        @media (max-width: 720px) {
+            nav a:not(.header-cta) {
+                display: none;
+            }
+            h1 {
+                font-size: 1.7rem;
+            }
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="back-link">← Все направления (ДЭ и ЕГЭ)</a>
+            <nav>
+                <a href="#qualifications">Квалификации</a>
+                <a href="#modules">Задания КИМ 2027</a>
+                <a href="#stack">ОС и СУБД</a>
+                <a href="#rules">Формат занятий</a>
+                <a href="#contacts" class="header-cta">Записаться</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="badges-row">
+                <span class="badge">Специальность 09.02.07</span>
+                <span class="badge">Актуальный КИМ 2027</span>
+                <span class="badge">Главный и линейный эксперт ДЭ</span>
+                <span class="badge badge-moscow">Изменённый формат ДЭ в г. Москва</span>
+            </div>
+            <h1>Подготовка к демонстрационному экзамену (ДЭ) 09.02.07 «Информационные системы и программирование»</h1>
+            <p class="hero-sub">Индивидуальная и групповая онлайн-подготовка к ДЭ 09.02.07 по собственной результативной методике. Помогаю разобрать все задания КИМ, избежать типичных ошибок при проверке и пройти пробный прогон на время. Преподаватель колледжа г. Москва, Алёна Вадимовна.</p>
+
+            <div class="moscow-alert">
+                <strong>Для студентов и колледжей г. Москва:</strong> учитываю все актуальные требования столичных площадок, включая <strong>изменённый формат сдачи демонстрационного экзамена 09.02.07 в Москве</strong>.
+            </div>
+
+            <div class="cta-group">
+                <a href="https://max.ru/u/f9LHodD0cOKUhkFnZwvcKa3yS6ZFiwIJRv54EiU6aFTVYUGmFDEG4tf2tD8" target="_blank" rel="noopener" class="btn btn-max">Написать в MAX</a>
+                <a href="https://t.me/alena_lisa" target="_blank" rel="noopener" class="btn btn-tg">Написать в Telegram</a>
+                <a href="https://rutube.ru/channel/13939535/" target="_blank" rel="noopener" class="btn btn-rutube">Видеоразборы 09.02.07 на Rutube</a>
+                <a href="#contacts" class="btn btn-outline">Почта и контакты</a>
+            </div>
+        </section>
+
+        <!-- Квалификации -->
+        <section id="qualifications">
+            <h2>Квалификации специальности 09.02.07</h2>
+            <p class="section-lead">Готовлю к сдаче демонстрационного экзамена 09.02.07 базового и профильного уровней по всем ключевым квалификациям:</p>
+            <div class="grid-3">
+                <div class="card">
+                    <span class="card-code">Квалификация 1</span>
+                    <h3>Программист</h3>
+                    <p>Проектирование реляционных БД в 3НФ, разработка настольных приложений (C# WinForms, WPF, Avalonia UI или Python), реализация фильтрации, сортировки, разграничения ролей и выгрузка проекта в Git.</p>
+                </div>
+                <div class="card">
+                    <span class="card-code">Квалификация 2</span>
+                    <h3>Администратор баз данных</h3>
+                    <p>Нормализация данных, построение ER-диаграмм, создание и администрирование баз в MSSQL, PostgreSQL, MySQL и Ред Базе Данных (Ред БД), написание сложных SQL-запросов, триггеров, процедур и резервное копирование.</p>
+                </div>
+                <div class="card">
+                    <span class="card-code">Квалификация 3</span>
+                    <h3>Специалист по информационным системам</h3>
+                    <p>Анализ предметной области, моделирование процессов и архитектуры ИС, проектирование БД, разработка и тестирование программных модулей, оформление технической документации по критериям КОД.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Модули КИМ 2027 -->
+        <section id="modules">
+            <h2>Что разбираем по структуре КИМ 09.02.07 (2027)</h2>
+            <p class="section-lead">Отрабатываем каждый модуль экзамена по критериям оценки экспертной комиссии, чтобы не терять баллы на формальных деталях.</p>
+            <div class="grid-2">
+                <div class="card">
+                    <span class="card-code">Задание 1</span>
+                    <h3>Проектирование БД в 3НФ, ER-диаграмма и импорт</h3>
+                    <ul>
+                        <li>Приведение исходных таблиц к 3-й нормальной форме (3НФ) и выделение справочников.</li>
+                        <li>Оформление ER-диаграммы (первичные PK и внешние FK ключи, типы данных, связи) и экспорт в PDF.</li>
+                        <li>Создание таблиц в СУБД и импорт данных из Excel/Calc без ошибок целостности.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <span class="card-code">Задание 2</span>
+                    <h3>Интерфейс, вывод каталога и бизнес-логика</h3>
+                    <ul>
+                        <li>Верстка форм по гайдлайну (шрифты, палитра, логотип, иконка окна).</li>
+                        <li>Вывод списка записей из БД, подстановка картинки-заглушки <code>picture.png</code>.</li>
+                        <li>Реализация расчёта скидок и цветовой подсветки строк по условиям ТЗ.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <span class="card-code">Задание 3</span>
+                    <h3>Авторизация, живой поиск, фильтры и сортировка</h3>
+                    <ul>
+                        <li>Вход в систему по логину/паролю, гостевой режим и разграничение прав (Клиент, Менеджер, Администратор).</li>
+                        <li>Совместная работа живого поиска (без кнопки), фильтрации по категориям и сортировки.</li>
+                        <li>Обработка исключений и корректные диалоговые окна сообщений.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <span class="card-code">Задание 4</span>
+                    <h3>Управление заказами, Git и финальная сдача</h3>
+                    <ul>
+                        <li>Реализация добавления, редактирования и удаления данных с проверкой ограничений.</li>
+                        <li>Правильная выгрузка исходного кода в репозиторий Git (без архивов) и оформление <code>README.md</code>.</li>
+                        <li>Репетиция экзамена на время с разбором ошибок по чек-листу эксперта.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Стек -->
+        <section id="stack">
+            <h2>Стек технологий и ОС для сдачи ДЭ 09.02.07</h2>
+            <p class="section-lead">Готовлю к демонстрационному экзамену как на стандартных стендах Windows, так и на отечественных ОС Linux.</p>
+            <div class="grid-2">
+                <div class="card">
+                    <span class="card-code">Среда Windows</span>
+                    <h3>Инструменты под ОС Windows</h3>
+                    <div class="tags-wrap">
+                        <span class="tech-tag">C#</span>
+                        <span class="tech-tag">Windows Forms</span>
+                        <span class="tech-tag">WPF</span>
+                        <span class="tech-tag">ADO.NET</span>
+                        <span class="tech-tag">Entity Framework (EF)</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Visual Studio</span>
+                        <span class="tech-tag">MSSQL</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">SQLite</span>
+                        <span class="tech-tag">MS Access</span>
+                        <span class="tech-tag">Visio</span>
+                        <span class="tech-tag">Excel</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <span class="card-code">Среда Linux</span>
+                    <h3>РедОС • Astra Linux • BaseAlt СПО</h3>
+                    <div class="tags-wrap">
+                        <span class="tech-tag">C#</span>
+                        <span class="tech-tag">Avalonia UI</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Visual Studio Code</span>
+                        <span class="tech-tag">Ред База Данных (Ред БД)</span>
+                        <span class="tech-tag">RedExpert</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">DBeaver</span>
+                        <span class="tech-tag">phpMyAdmin</span>
+                        <span class="tech-tag">Umbrello</span>
+                        <span class="tech-tag">LibreOffice Calc</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Условия и оплата -->
+        <section id="rules">
+            <h2>Формат занятий</h2>
+            <div class="rules-box">
+                <ul class="check-list">
+                    <li><strong>Формат проведения:</strong> индивидуальные или групповые занятия онлайн с демонстрацией экрана и разбором вашего кода/БД.</li>
+                    <li><strong>Продолжительность и расчет:</strong> оплата производится за академический час (<strong>45 минут</strong>). Стоимость зависит от типа услуги, сложности модуля или задания.</li>
+                    <li><strong>Индивидуальный план:</strong> на старте проводим вводное обсуждение, определяем цели и формируем индивидуальную траекторию обучения.</li>
+                    <li><strong>Официальное оформление:</strong> работаю официально (НПД / самозанятость и договоры с юр. лицами) — каждая оплата фиксируется, и вам обязательно выдаётся официальный чек.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq">
+            <h2>Частые вопросы о подготовке к ДЭ 09.02.07</h2>
+            <div class="faq-list">
+                <details class="faq-item" open>
+                    <summary>С чего начинается подготовка к демонстрационному экзамену 09.02.07?</summary>
+                    <p>На первом занятии (по постоплате) мы определяем вашу квалификацию (Программист, Администратор БД или Специалист по ИС), проверяем текущий уровень знаний, уточняем ОС и СУБД вашего колледжа и составляем индивидуальную траекторию подготовки к ДЭ.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Можно ли подготовиться, если экзамен проходит на Astra Linux, РедОС или BaseAlt СПО?</summary>
+                    <p>Да, я готовлю к сдаче ДЭ 09.02.07 на отечественных дистрибутивах Linux: разбираем настройку окружения, проектирование в Umbrello, работу с Ред Базой Данных (Ред БД) через RedExpert, PostgreSQL и разработку интерфейса на Avalonia UI в VS Code.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Помогаете ли вы студентам колледжей Москвы с учётом региональных особенностей ДЭ?</summary>
+                    <p>Да, как действующий преподаватель колледжа г. Москва, главный и линейный эксперт ДЭ, я знаю актуальный изменённый формат проведения и проверки демонстрационного экзамена в Москве и выстраиваю подготовку с учётом этих требований.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section id="contacts">
+            <div class="contact-section">
+                <h2>Записаться на подготовку к ДЭ 09.02.07</h2>
+                <p>Напишите в удобный мессенджер вашу квалификацию, ОС (Windows или Linux) и примерные сроки экзамена — обсудим план подготовки и время первого занятия.</p>
+                
+                <div class="contact-buttons">
+                    <a href="https://max.ru/u/f9LHodD0cOKUhkFnZwvcKa3yS6ZFiwIJRv54EiU6aFTVYUGmFDEG4tf2tD8" target="_blank" rel="noopener" class="btn btn-max">Написать в MAX</a>
+                    <a href="https://t.me/alena_lisa" target="_blank" rel="noopener" class="btn btn-tg">Написать в Telegram</a>
+                    <a href="https://rutube.ru/channel/13939535/" target="_blank" rel="noopener" class="btn btn-rutube">Канал на Rutube</a>
+                </div>
+
+                <div class="email-block">
+                    Почта (для родителей, учебных заведений и юр. лиц): <a href="mailto:16alena161003@gmail.com">16alena161003@gmail.com</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            © 2026–2027 • Алёна Вадимовна • Подготовка к демонстрационному экзамену 09.02.07 • <a href="index.html">На главную (09.02.11, 09.02.12, ЕГЭ/ОГЭ)</a>
+        </div>
+    </footer>
+
+</body>
+</html>
